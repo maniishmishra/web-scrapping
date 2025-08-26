@@ -98,5 +98,5 @@ Deployment as a web app with Flask/Django.
 
 👨‍💻 Author
 
-Developed by [Your Name]
-📧 Contact: your.email@example.com
+Developed by [Manish Kumar Mishra]
+📧 Contact: maniishmishra10@gmail.com
